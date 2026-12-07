@@ -126,11 +126,10 @@
   .section-head h2{font-family:"Newsreader",serif;font-size:28px;margin:0;line-height:1}
   .section-head p{margin:0;color:var(--muted);font-size:14px;font-family:"IBM Plex Mono",monospace}
   .index{border:1.5px solid var(--line2);background:var(--card);overflow:hidden}
-  .index a{display:grid;grid-template-columns:72px 1fr auto auto;gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s, transform .2s, padding-left .2s}
+  .index a{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s, transform .2s, padding-left .2s}
   .index a:last-child{border:none}
   .index a:hover{background:var(--paper2);padding-left:22px}
-  @media(max-width:640px){.index a{grid-template-columns:56px 1fr auto}.index .idx-date{display:none}}
-  .idx-no{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:13px}
+  @media(max-width:640px){.index a{grid-template-columns:1fr auto}.index .idx-date{display:none}}
   .idx-title{font-weight:600;font-size:15px}
   .idx-title span{display:block;font-weight:400;color:var(--muted);font-size:13px}
   .idx-date{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
@@ -149,21 +148,21 @@
   .entry{border:1.5px solid var(--line2);background:var(--card);margin-top:20px;box-shadow:var(--shadow)}
   .entry:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--line2)}
   .entry{transition:transform .3s ease, box-shadow .3s ease, background-color .45s ease}
-  .entry-head{display:grid;grid-template-columns:110px 1fr auto;gap:0;border-bottom:1px solid var(--line)}
+  .entry-head{display:grid;grid-template-columns:110px 1fr auto;gap:0;border-bottom:1px solid var(--line);align-items:start}
   @media(max-width:640px){.entry-head{grid-template-columns:1fr auto}.entry-side{display:none}}
-  .entry-side{border-right:1px solid var(--line);padding:18px 14px;font-family:"IBM Plex Mono",monospace}
-  .entry-side .no{font-size:22px;font-weight:700;line-height:1}
-  .entry-side .dt{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5;text-transform:uppercase;letter-spacing:.06em}
-  .progress-mini{margin-top:14px}
-  .progress-mini label{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-  .progress-mini .track{margin-top:5px}
-  .entry-title{padding:18px 20px 16px}
+  .entry-side{border-right:1px solid var(--line);padding:18px 14px 14px;font-family:"IBM Plex Mono",monospace}
+  .entry-side .dt{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.5;text-transform:uppercase;letter-spacing:.06em}
+  .progress-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;max-width:560px}
+  .progress-strip label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+  .progress-strip .track{flex:1;min-width:80px}
+  .progress-strip .ptext{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;white-space:nowrap}
+  .entry-title{padding:16px 20px 14px}
   .entry-title h3{margin:0 0 6px;font-family:"Newsreader",serif;font-size:26px;line-height:1.05}
   .entry-title p{margin:0;color:var(--muted);font-size:15px}
   .entry-verdict{padding:18px 16px 0 0}
   .entry-body{padding:0 20px 20px 20px}
-  @media(min-width:641px){.entry-body{margin-left:110px;padding-left:20px}}
-  .hyp{border-left:3px solid var(--accent);background:var(--paper2);padding:12px 14px;margin:16px 0}
+  
+  .hyp{border-left:3px solid var(--accent);background:var(--paper2);padding:12px 14px;margin:12px 0 14px}
   .hyp label{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
   .hyp p{margin:4px 0 0;font-family:"Newsreader",serif;font-style:italic;font-size:17px;line-height:1.45}
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
@@ -337,6 +336,24 @@
   .footer-bottom nav{display:flex;gap:16px;flex-wrap:wrap}
   .footer-bottom nav a{font-size:13px;text-decoration:none;color:var(--muted)}
   .footer-bottom nav a:hover{color:var(--accent)}
+  /* contact section */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .contact-card{border:1.5px solid var(--line2);background:var(--card);padding:18px 20px;transition:transform .25s, box-shadow .25s}
+  .contact-card:hover{transform:translateY(-3px);box-shadow:5px 5px 0 var(--line2)}
+  .contact-card .ck{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .contact-card .cv{font-family:"Newsreader",serif;font-size:20px;font-weight:700;margin-top:6px;line-height:1.3;word-break:break-word}
+  .contact-card p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.55}
+  .contact-card a{text-decoration:none}
+  .contact-card a:hover{color:var(--accent)}
+
+  /* phone header fix */
+  @media(max-width:640px){
+    .topbar{flex-direction:column;align-items:flex-start;gap:5px}
+    .sitenav{gap:2px;padding:8px 0}
+    .sitenav a{padding:7px 8px;font-size:11.5px}
+    .themebar{gap:8px}
+  }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important}
     .reveal{opacity:1;transform:none} .fill{width:var(--w)!important}
@@ -397,14 +414,12 @@
         <a href="https://leetcode.com/u/Bhavyagcode" target="_blank" rel="noopener">LeetCode ↗</a>
         <span aria-hidden="true">·</span>
         <a href="https://codeforces.com/profile/bhavyag1337" target="_blank" rel="noopener">Codeforces ↗</a>
-        <span aria-hidden="true">·</span>
-        <span>+91-8287015740</span>
       </div>
       <div class="stats reveal">
-        <div class="stat"><div class="num"><span class="count-up" data-target="713851">0</span></div><div class="lab">Rows in the NIMS traffic dataset analysed in EXP-03</div></div>
-        <div class="stat"><div class="num"><span class="count-up" data-target="31">0</span>B</div><div class="lab">Gemma 4 model size in the Kaggle agent — EXP-02</div></div>
-        <div class="stat"><div class="num"><span class="count-up" data-target="32">0</span></div><div class="lab">Effective layers from 16 stored — EXP-04, in development</div></div>
-        <div class="stat"><div class="num">6 + 3</div><div class="lab">Experiments logged · 3 more queued on the bench</div></div>
+        <div class="stat"><div class="num"><span class="count-up" data-target="713851">0</span></div><div class="lab">Rows in the NIMS traffic dataset analysed in Encrypted Traffic Classification</div></div>
+        <div class="stat"><div class="num"><span class="count-up" data-target="31">0</span>B</div><div class="lab">Gemma 4 model size in the Kaggle Gemma 4 agent</div></div>
+        <div class="stat"><div class="num"><span class="count-up" data-target="52">0</span></div><div class="lab">Effective layers from 28 stored — Looped Coder, in development</div></div>
+        <div class="stat"><div class="num">6</div><div class="lab">Experiments logged — each with its setup, results and status</div></div>
       </div>
     </div>
     <aside class="meta hero-anim hero-anim-3" aria-label="Profile at a glance">
@@ -414,20 +429,20 @@
         <div><dt>Education</dt><dd>B.Tech CS — VIPS, New Delhi</dd></div>
         <div><dt>Experience</dt><dd>Backend Intern, FlyRank · 2 months</dd></div>
         <div><dt>Focus</dt><dd>Backend · ML Systems · Networks</dd></div>
-        <div><dt>Languages</dt><dd>Python · C/C++ · JavaScript</dd></div>
+        <div><dt>Languages</dt><dd>Python · C/C++ · JavaScript · Java</dd></div>
         <div><dt>Certificates</dt><dd>NPTEL 86% · Red Hat RH104</dd></div>
         <div><dt>Training</dt><dd>IIT Roorkee Summer Training</dd></div>
-        <div><dt>Entries</dt><dd>6 logged · 3 queued</dd></div>
+        <div><dt>Entries</dt><dd>6 experiments logged</dd></div>
         <div><dt>Hobbies</dt><dd>3D Designing · Game Development</dd></div>
         <div><dt>Codeforces</dt><dd><a href="https://codeforces.com/profile/bhavyag1337" target="_blank" rel="noopener">bhavyag1337 ↗</a></dd></div>
-        <div><dt>Status</dt><dd>2 in development · 1 running · 3 shipped</dd></div>
+        <div><dt>Status</dt><dd>2 in development · 4 shipped</dd></div>
       </dl>
       <div style="padding:0 16px 16px;font-size:13.5px;color:var(--muted)">Off the clock: designing in 3D and building games — see <a href="#about">Hobbies &amp; Interests</a> below.</div>
     </aside>
   </header>
 
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack">
-    <span>Now building <b>EXP-04 Looped Coder — diagnostic run</b> · Now building <b>EXP-03 Traffic Classifier — 5-seed re-run</b> · Running <b>EXP-02 Kaggle Gemma 4 — deadline 2 Dec 2026</b> · Shipped <b>EXP-01 ARGUS</b> · Shipped <b>EXP-01B RecoShop</b> · Shipped <b>EXP-01C RAG-Project</b> · Queued <b>NetPulse · FlowGuard · NetSim Live</b> ·&nbsp;</span><span>Now building <b>EXP-04 Looped Coder — diagnostic run</b> · Now building <b>EXP-03 Traffic Classifier — 5-seed re-run</b> · Running <b>EXP-02 Kaggle Gemma 4 — deadline 2 Dec 2026</b> · Shipped <b>EXP-01 ARGUS</b> · Shipped <b>EXP-01B RecoShop</b> · Shipped <b>EXP-01C RAG-Project</b> · Queued <b>NetPulse · FlowGuard · NetSim Live</b> ·&nbsp;</span>
+    <span>Now building <b>Looped Coder — v2 developed</b> · Now building <b>Traffic Classifier — 5-seed re-run</b> · Bronze <b>Kaggle Gemma 4 — score 0.19</b> · Shipped <b>ARGUS</b> · Shipped <b>RecoShop</b> · Shipped <b>RAG-Project</b> ·&nbsp;</span><span>Now building <b>Looped Coder — v2 developed</b> · Now building <b>Traffic Classifier — 5-seed re-run</b> · Bronze <b>Kaggle Gemma 4 — score 0.19</b> · Shipped <b>ARGUS</b> · Shipped <b>RecoShop</b> · Shipped <b>RAG-Project</b> ·&nbsp;</span>
   </div></div>
 
   <!-- FEATURED PROJECT — MiniReIDB -->
@@ -459,22 +474,22 @@
   <!-- INDEX -->
   <div class="section-head reveal"><h2>Contents</h2><p>Tap an entry to jump to its full log</p></div>
   <nav class="index reveal" aria-label="Experiment index">
-    <a href="#exp04"><span class="idx-no">EXP-04</span><span class="idx-title">Looped Coder Model<span>Can 16 stored layers act like 32? — in active development</span></span><span class="idx-date">NOV 2026</span><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></a>
-    <a href="#exp03"><span class="idx-no">EXP-03</span><span class="idx-title">Encrypted Traffic Classification<span>Metadata only — no payload inspection · refining the evaluation</span></span><span class="idx-date">NOV 2026</span><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></a>
-    <a href="#exp02"><span class="idx-no">EXP-02</span><span class="idx-title">Kaggle Gemma 4 Developer Agent<span>31B, 4-bit QLoRA, 10 hrs of GPU quota</span></span><span class="idx-date">NOV–DEC 2026</span><span class="verdict v-running"><span class="pulse-dot"></span>Running</span></a>
-    <a href="#exp01"><span class="idx-no">EXP-01</span><span class="idx-title">ARGUS — Research Brief Agent<span>Multi-agent pipeline · LangChain · Chroma · Groq LLMs</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#exp01b"><span class="idx-no">EXP-01B</span><span class="idx-title">RecoShop — Recommendation E-commerce<span>REST APIs that recommend from each shopper's browsing</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#exp01c"><span class="idx-no">EXP-01C</span><span class="idx-title">RAG-Project — Retrieval-Augmented Generation<span>Vector retrieval + LLM answers · on GitHub</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#experience"><span class="idx-no">EXP</span><span class="idx-title">Experience — Backend Intern, FlyRank<span>Task app with 15 features · AI photo-matching at 14/14 (100%)</span></span><span class="idx-date">2 MONTHS</span><span class="verdict v-shipped">✓ Completed</span></a>
-    <a href="#proj-minireidb"><span class="idx-no">PRJ-01</span><span class="idx-title">Project Log — MiniReIDB<span>Full log: database engine from scratch in C++ · 810,000 rows in 6.6s</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#proj-argus"><span class="idx-no">PRJ-02</span><span class="idx-title">Project Log — ARGUS<span>Full log: research brief agent in a multi-agent pipeline</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#proj-recoshop"><span class="idx-no">PRJ-03</span><span class="idx-title">Project Log — RecoShop<span>Full log: e-commerce app with browsing-based recommendations</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
-    <a href="#skills"><span class="idx-no">SKILL</span><span class="idx-title">Skills<span>Languages · AI/ML · Backend &amp; APIs · Databases · Tools</span></span><span class="idx-date">STACK</span><span class="verdict v-shipped">✓ Full Set</span></a>
-    <a href="#cert-nptel"><span class="idx-no">CERT-01</span><span class="idx-title">Certificate Log — NPTEL, Mathematical Foundations for ML<span>Completed with a score of 86%</span></span><span class="idx-date">NPTEL</span><span class="verdict v-shipped">✓ 86%</span></a>
-    <a href="#cert-redhat"><span class="idx-no">CERT-02</span><span class="idx-title">Certificate Log — Red Hat Linux Fundamentals<span>RH104 — Linux command-line &amp; system administration</span></span><span class="idx-date">RED HAT</span><span class="verdict v-shipped">✓ RH104</span></a>
-    <a href="#train-iit"><span class="idx-no">TRAIN</span><span class="idx-title">Training Log — IIT Roorkee Summer Training<span>Application-based project · software engineering in industry scenarios</span></span><span class="idx-date">IIT ROORKEE</span><span class="verdict v-shipped">✓ Completed</span></a>
-    <a href="#about"><span class="idx-no">ABOUT</span><span class="idx-title">Education &amp; Hobbies<span>VIPS B.Tech CS · 3D designing · game development</span></span><span class="idx-date">ABOUT</span><span class="verdict v-shipped">✓ About</span></a>
-    <a href="#contact"><span class="idx-no">CONTACT</span><span class="idx-title">Contact<span>Email · phone · LinkedIn · GitHub · LeetCode · Codeforces — in the footer</span></span><span class="idx-date">FOOTER</span><span class="verdict v-running"><span class="pulse-dot"></span>Open</span></a>
+    <a href="#exp04"><span class="idx-title">Looped Coder Model<span>Can 28 stored layers act like 52? — in active development</span></span><span class="idx-date">NOV 2026</span><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></a>
+    <a href="#exp03"><span class="idx-title">Encrypted Traffic Classification<span>Metadata only — no payload inspection · refining the evaluation</span></span><span class="idx-date">NOV 2026</span><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></a>
+    <a href="#exp02"><span class="idx-title">Kaggle Gemma 4 Developer Agent<span>31B, 4-bit QLoRA, 10 hrs of GPU quota</span></span><span class="idx-date">NOV–DEC 2026</span><span class="verdict v-shipped">✓ Bronze · 0.19</span></a>
+    <a href="#exp01"><span class="idx-title">ARGUS — Research Brief Agent<span>Multi-agent pipeline · LangChain · Chroma · Groq LLMs</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#exp01b"><span class="idx-title">RecoShop — Recommendation E-commerce<span>REST APIs that recommend from each shopper's browsing</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#exp01c"><span class="idx-title">RAG-Project — Retrieval-Augmented Generation<span>Vector retrieval + LLM answers · on GitHub</span></span><span class="idx-date">2024—26</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#experience"><span class="idx-title">Experience — Backend Intern, FlyRank<span>Task app with 15 features · AI image classification at 14/14 (100%)</span></span><span class="idx-date">2 MONTHS</span><span class="verdict v-shipped">✓ Completed</span></a>
+    <a href="#proj-minireidb"><span class="idx-title">MiniReIDB<span>Full log: database engine from scratch in C++ · 810,000 rows in 6.6s</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#proj-argus"><span class="idx-title">ARGUS<span>Full log: research brief agent in a multi-agent pipeline</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#proj-recoshop"><span class="idx-title">RecoShop<span>Full log: e-commerce app with browsing-based recommendations</span></span><span class="idx-date">PROJECT</span><span class="verdict v-shipped">✓ Shipped</span></a>
+    <a href="#skills"><span class="idx-title">Skills<span>Languages · AI/ML · Backend &amp; APIs · Databases · Tools</span></span><span class="idx-date">STACK</span><span class="verdict v-shipped">✓ Full Set</span></a>
+    <a href="#cert-nptel"><span class="idx-title">Certificate Log — NPTEL, Mathematical Foundations for ML<span>Completed with a score of 86%</span></span><span class="idx-date">NPTEL</span><span class="verdict v-shipped">✓ 86%</span></a>
+    <a href="#cert-redhat"><span class="idx-title">Certificate Log — Red Hat Linux Fundamentals<span>RH104 — Linux command-line &amp; system administration</span></span><span class="idx-date">RED HAT</span><span class="verdict v-shipped">✓ RH104</span></a>
+    <a href="#train-iit"><span class="idx-title">Training Log — IIT Roorkee Summer Training<span>Application-based project · software engineering in industry scenarios</span></span><span class="idx-date">IIT ROORKEE</span><span class="verdict v-shipped">✓ Completed</span></a>
+    <a href="#about"><span class="idx-title">Education &amp; Hobbies<span>VIPS B.Tech CS · 3D designing · game development</span></span><span class="idx-date">ABOUT</span><span class="verdict v-shipped">✓ About</span></a>
+    <a href="#contact"><span class="idx-title">Contact<span>Email · LinkedIn · GitHub · LeetCode · Codeforces — full contact section below</span></span><span class="idx-date">CONTACT</span><span class="verdict v-running"><span class="pulse-dot"></span>Open</span></a>
   </nav>
 
   <!-- LOG -->
@@ -483,44 +498,43 @@
     <button data-filter="all" aria-pressed="true">All entries</button>
     <button data-filter="shipped" aria-pressed="false">Shipped</button>
     <button data-filter="dev" aria-pressed="false">In Development</button>
-    <button data-filter="running" aria-pressed="false">Running</button>
     <span class="count" id="count">Showing 6 of 6</span>
   </div>
 
-  <!-- EXP 04 -->
+  <!-- Looped Coder -->
   <article class="entry reveal" id="exp04" data-status="dev">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">04</div><div class="dt">24–25 Nov<br>2026<br><br>Colab T4<br>Kaggle T4</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill orange" style="--w:45%"></div></div><div style="font-size:11px;margin-top:4px">Diagnostic phase · 45%</div></div></div>
-      <div class="entry-title"><h3>Looped Coder Model</h3><p>Rebuilding a 1.5B coder so fewer stored layers do the work of many — for a 16 GB Intel Mac that can't fit the big models. Currently in development and being iterated on.</p></div>
+      <div class="entry-side"><div class="dt">24–25 Nov<br>2026<br><br>Colab T4<br>Kaggle T4</div></div>
+      <div class="entry-title"><h3>Looped Coder Model</h3><p>Rebuilding a 1.5B coder so fewer stored layers do the work of many — for a 16 GB Intel Mac that can't fit the big models. Currently in development and being iterated on.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill orange" style="--w:75%"></div></div><span class="ptext">V2 developed · 75%</span></div></div>
       <div class="entry-verdict"><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></div>
     </div>
     <div class="entry-body">
-      <div class="hyp"><label>Hypothesis</label><p>If I loop a small core of Qwen2.5-Coder-1.5B layers — 4 prelude + 8 core ×3 + 4 coda = 16 stored / 32 effective — it will retain most coding ability at half the stored depth.</p></div>
+      <div class="hyp"><label>Hypothesis</label><p>If I re-run the middle of Qwen2.5-Coder-1.5B — prelude 6 + core 12 ×3 + coda 10 = 52 effective layers from 28 stored — the model does the work of a much deeper network without storing one, so it can run on a 16 GB Intel Mac.</p></div>
       <div class="grid3">
-        <div class="cell"><label>Base</label><p>Qwen2.5-Coder-1.5B-Instruct<br>28 layers, 1.54B params</p></div>
-        <div class="cell"><label>Method</label><p>4-bit QLoRA, rank 16<br>3,000 CodeAlpaca examples<br>Looped model: ~0.99B stored params</p></div>
-        <div class="cell"><label>Constraint</label><p>Only free T4 GPUs for training<br>Must run locally on Intel Mac, 16 GB RAM</p></div>
+        <div class="cell"><label>Base model</label><p>Qwen2.5-Coder-1.5B-Instruct<br>28 stored layers</p></div>
+        <div class="cell"><label>Loop design — v2</label><p>Prelude 6 + core 12 run 3 times + coda 10<br>= 52 effective layers<br>Gated loop, gate starting at 0 — merged gate: −0.0521</p></div>
+        <div class="cell"><label>Training</label><p>LoRA r=32<br>10,000 CodeAlpaca examples<br>Constraint: must run locally on Intel Mac, 16 GB RAM</p></div>
       </div>
       <div class="results">
-        <div class="chart"><h4>Progress so far — pass@1, first 50 tasks</h4>
-          <div class="bar-row"><span>HumanEval base</span><div class="track"><div class="fill green" style="--w:74%"></div></div><b>74%</b></div>
-          <div class="bar-row"><span>HumanEval looped*</span><div class="track"><div class="fill dev" style="--w:3%"></div></div><b>0%*</b></div>
-          <div class="bar-row"><span>MBPP base (3-shot)</span><div class="track"><div class="fill green" style="--w:54%"></div></div><b>54%</b></div>
-          <div class="bar-row"><span>MBPP looped*</span><div class="track"><div class="fill dev" style="--w:3%"></div></div><b>0%*</b></div>
-          <p style="font-size:13px;color:var(--muted);margin:10px 0 0">*Interim result from the first merged build — this is the starting point for the current development sprint, not the final number. The looped build also runs ~7× slower per task right now, so speed is on the same optimisation list.</p>
+        <div class="chart"><h4>lm-eval — limit 50, pass@1</h4>
+          <div class="bar-row"><span>HumanEval base</span><div class="track"><div class="fill green" style="--w:74%"></div></div><b>0.74</b></div>
+          <div class="bar-row"><span>HumanEval v2</span><div class="track"><div class="fill dev" style="--w:66%"></div></div><b>0.66</b></div>
+          <div class="bar-row"><span>MBPP base</span><div class="track"><div class="fill green" style="--w:54%"></div></div><b>0.54</b></div>
+          <div class="bar-row"><span>MBPP v2</span><div class="track"><div class="fill dev" style="--w:24%"></div></div><b>0.24</b></div>
+          <p style="font-size:13px;color:var(--muted);margin:10px 0 0">lm-eval scores for the merged v2 build at limit 50: HumanEval 0.66 against a 0.74 baseline, MBPP 0.24 against 0.54. Closing the remaining gap — especially on MBPP — is the focus of the next iteration.</p>
         </div>
-        <div class="metric"><div class="big">0% → target: close to 74%</div><div class="lab"><b>Status: In active development.</b> The gap between the interim build and the baseline is exactly what the next iteration is focused on. The log keeps the interim numbers visible while it improves — that's how real development looks, week to week.</div></div>
+        <div class="metric"><div class="big">0.66 HumanEval · 0.24 MBPP</div><div class="lab"><b>Status: v2 developed — still in development.</b> Local checks on the same first 50 HumanEval tasks tell a closer story: <b>loops=1 scored 47/50</b> and <b>loops=3 scored 48/50</b> — looping ahead by one problem, within noise. The quick 5-prompt test (reverse, evens, factorial, palindrome, fib) passed <b>5/5 at loops 1, 2 and 3</b>.</div></div>
       </div>
-      <div class="learn"><strong>Currently in development / Next iteration</strong> Isolating which stage needs tuning — looping vs. LoRA training vs. 4-bit merge — with a diagnostic run: same prompt on (A1) untrained looped ×1, (A3) untrained looped ×3, (B) trained merged. That result decides the next build before any retraining.</div>
+      <div class="learn"><strong>Currently in development / Next iteration</strong> v2 is developed and benchmarked two ways: lm-eval at limit 50 (HumanEval 0.66, MBPP 0.24) and the local first-50 run (47/50 at loops=1, 48/50 at loops=3). Next, isolating which stage needs tuning — looping vs. LoRA training vs. the merge — before any retraining.</div>
       <div class="entry-foot"><span class="tag">PyTorch</span><span class="tag">QLoRA</span><span class="tag">lm-eval</span><span class="tag">Transformers</span></div>
     </div>
   </article>
 
-  <!-- EXP 03 -->
+  <!-- Encrypted Traffic Classification -->
   <article class="entry reveal" id="exp03" data-status="dev">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">03</div><div class="dt">17 Nov<br>2026<br><br>CN Project<br>Idea 7</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill orange" style="--w:70%"></div></div><div style="font-size:11px;margin-top:4px">Refining · 70%</div></div></div>
-      <div class="entry-title"><h3>Encrypted Traffic Classification</h3><p>Classifying encrypted traffic without ever looking inside the payload — for privacy-first network monitoring. Core system built and submitted; now in development to strengthen the evaluation.</p></div>
+      <div class="entry-side"><div class="dt">17 Nov<br>2026<br><br>CN Project<br>Idea 7</div></div>
+      <div class="entry-title"><h3>Encrypted Traffic Classification</h3><p>Classifying encrypted traffic without ever looking inside the payload — for privacy-first network monitoring. Core system built and submitted; now in development to strengthen the evaluation.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill orange" style="--w:70%"></div></div><span class="ptext">Refining · 70%</span></div></div>
       <div class="entry-verdict"><span class="verdict v-dev"><span class="pulse-dot"></span>In Development</span></div>
     </div>
     <div class="entry-body">
@@ -544,12 +558,12 @@
     </div>
   </article>
 
-  <!-- EXP 02 -->
-  <article class="entry reveal" id="exp02" data-status="running">
+  <!-- Kaggle Gemma 4 -->
+  <article class="entry reveal" id="exp02" data-status="shipped">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">02</div><div class="dt">Nov–2 Dec<br>2026<br><br>Kaggle<br>Competition</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill orange" style="--w:60%"></div></div><div style="font-size:11px;margin-top:4px">Baseline ready · 60%</div></div></div>
-      <div class="entry-title"><h3>Kaggle Gemma 4 Developer Agent</h3><p>An agent that reads a GitHub issue and writes the patch — built on a 31B model that only fits because it's already 4-bit.</p></div>
-      <div class="entry-verdict"><span class="verdict v-running"><span class="pulse-dot"></span>Running</span></div>
+      <div class="entry-side"><div class="dt">Nov–2 Dec<br>2026<br><br>Kaggle<br>Competition</div></div>
+      <div class="entry-title"><h3>Kaggle Gemma 4 Developer Agent</h3><p>An agent that reads a GitHub issue and writes the patch — built on a 31B model that only fits because it's already 4-bit.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><span class="ptext">Complete · 100% — Bronze</span></div></div>
+      <div class="entry-verdict"><span class="verdict v-shipped">✓ Bronze</span></div>
     </div>
     <div class="entry-body">
       <div class="hyp"><label>Hypothesis</label><p>Prompt = problem statement (+ hints), completion = patch — never training on test patches — with disciplined agent config will beat a bigger, sloppier prompt.</p></div>
@@ -560,18 +574,18 @@
       </div>
       <div class="results">
         <div class="metric"><div class="big">One dial at a time</div><div class="lab">Baseline submitted first with only <i>prompts/system.md</i> tuned — minimal-patch workflow, never touch tests, verify narrow then widen. Every later submission changes exactly one variable.</div></div>
-        <div class="metric"><div class="big">Agent, not just a model</div><div class="lab">Custom <i>agent.yaml</i> + a read-only code-analyzer sub-agent (thinking budget 1,024) so the system design is visible to judges, not just the fine-tune.</div></div>
+        <div class="metric"><div class="big">0.19 — Bronze level</div><div class="lab"><b>Final result:</b> the agent scored <b>0.19</b> in the competition — a <b>bronze-level achievement</b>. Custom <i>agent.yaml</i> + a read-only code-analyzer sub-agent (thinking budget 1,024) made the system design visible to judges, not just the fine-tune.</div></div>
       </div>
-      <div class="learn"><strong>Status — Running</strong> Baseline zip verified and ready. Awaiting Kaggle acceptance / first score — this entry updates as development continues and the result lands.</div>
+      <div class="learn"><strong>Result — Bronze</strong> Finished with a score of 0.19 — a bronze-level achievement in the competition. The baseline-first discipline paid off: one variable changed per submission, so every score movement had a known cause.</div>
       <div class="entry-foot"><span class="tag">Gemma 4</span><span class="tag">QLoRA</span><span class="tag">Agents</span><span class="tag">Kaggle</span></div>
     </div>
   </article>
 
-  <!-- EXP 01 — ARGUS (its own log) -->
+  <!-- ARGUS -->
   <article class="entry reveal" id="exp01" data-status="shipped">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">01</div><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><div style="font-size:11px;margin-top:4px">Complete · 100%</div></div></div>
-      <div class="entry-title"><h3>ARGUS — Research Brief Agent</h3><p>One project, one log. A Python agent that turns a clarified user request into a structured research mission, sitting between the Clarify and Supervisor agents of a multi-agent pipeline.</p></div>
+      <div class="entry-side"><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div></div>
+      <div class="entry-title"><h3>ARGUS — Research Brief Agent</h3><p>One project, one log. A Python agent that turns a clarified user request into a structured research mission, sitting between the Clarify and Supervisor agents of a multi-agent pipeline.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><span class="ptext">Complete · 100%</span></div></div>
       <div class="entry-verdict"><span class="verdict v-shipped">✓ Shipped</span></div>
     </div>
     <div class="entry-body">
@@ -580,16 +594,16 @@
         <div class="cell"><label>Stack</label><p>Python · LangChain · Chroma<br>Groq-hosted LLMs · LangGraph-compatible node</p></div>
         <div class="cell"><label>Validation</label><p>Evaluation runner with offline mode + automated pytest tests for brief quality</p></div>
       </div>
-      <div class="learn"><strong>Log note</strong> Kept consistent across prompt and model changes by its own evaluation runner — brief quality is checked, not eyeballed. Full write-up in its own project log: <a href="#proj-argus">PRJ-02 — ARGUS ↓</a></div>
+      <div class="learn"><strong>Log note</strong> Kept consistent across prompt and model changes by its own evaluation runner — brief quality is checked, not eyeballed. Full write-up in its own project log: <a href="#proj-argus">ARGUS project log ↓</a></div>
       <div class="entry-foot"><a href="https://github.com/CodeBhavyaG" target="_blank" rel="noopener">View on GitHub ↗</a><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">Chroma</span><span class="tag">LangGraph</span></div>
     </div>
   </article>
 
-  <!-- EXP 01B — RecoShop (its own log) -->
+  <!-- RecoShop -->
   <article class="entry reveal" id="exp01b" data-status="shipped">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">01B</div><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><div style="font-size:11px;margin-top:4px">Complete · 100%</div></div></div>
-      <div class="entry-title"><h3>RecoShop — Recommendation E-commerce</h3><p>One project, one log. An e-commerce app whose REST APIs recommend products based on each shopper's own browsing.</p></div>
+      <div class="entry-side"><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div></div>
+      <div class="entry-title"><h3>RecoShop — Recommendation E-commerce</h3><p>One project, one log. An e-commerce app whose REST APIs recommend products based on each shopper's own browsing.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><span class="ptext">Complete · 100%</span></div></div>
       <div class="entry-verdict"><span class="verdict v-shipped">✓ Shipped</span></div>
     </div>
     <div class="entry-body">
@@ -598,16 +612,16 @@
         <div class="cell"><label>Stack</label><p>Python · MongoDB<br>Node.js · Express.js · REST APIs</p></div>
         <div class="cell"><label>Design</label><p>Codebase structured for fast page loads and easy management of products, users and orders</p></div>
       </div>
-      <div class="learn"><strong>Log note</strong> The recommendation logic reads each shopper's browsing, so two shoppers see different suggestions from the same catalogue. Full write-up in its own project log: <a href="#proj-recoshop">PRJ-03 — RecoShop ↓</a></div>
+      <div class="learn"><strong>Log note</strong> The recommendation logic reads each shopper's browsing, so two shoppers see different suggestions from the same catalogue. Full write-up in its own project log: <a href="#proj-recoshop">RecoShop project log ↓</a></div>
       <div class="entry-foot"><a href="https://github.com/CodeBhavyaG" target="_blank" rel="noopener">View on GitHub ↗</a><span class="tag">MongoDB</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span></div>
     </div>
   </article>
 
-  <!-- EXP 01C — RAG-Project (its own log) -->
+  <!-- RAG-Project -->
   <article class="entry reveal" id="exp01c" data-status="shipped">
     <div class="entry-head">
-      <div class="entry-side"><div class="no">01C</div><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div><div class="progress-mini"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><div style="font-size:11px;margin-top:4px">Complete · 100%</div></div></div>
-      <div class="entry-title"><h3>RAG-Project — Retrieval-Augmented Generation</h3><p>One project, one log. A retrieval-augmented generation project: documents are indexed in a vector store and retrieved at query time so the model's answers are grounded in the source material.</p></div>
+      <div class="entry-side"><div class="dt">2024—<br>2026<br><br>GitHub<br>CodeBhavyaG</div></div>
+      <div class="entry-title"><h3>RAG-Project — Retrieval-Augmented Generation</h3><p>One project, one log. A retrieval-augmented generation project: documents are indexed in a vector store and retrieved at query time so the model's answers are grounded in the source material.</p><div class="progress-strip"><label>Progress</label><div class="track"><div class="fill green" style="--w:100%"></div></div><span class="ptext">Complete · 100%</span></div></div>
       <div class="entry-verdict"><span class="verdict v-shipped">✓ Shipped</span></div>
     </div>
     <div class="entry-body">
@@ -635,8 +649,8 @@
           <p>Built a task management app with <b>15 working features</b> — login, task lists, search, and usage counts — storing all data in a database so users could reliably track their work.</p>
         </div>
         <div class="exp-item">
-          <div class="k">AI photo-matching<br><span class="big">14/14 · 100%</span></div>
-          <p>Engineered an AI photo-matching tool that picked the right photo for <b>14/14 test articles (100%)</b>, verified by <b>5 automated tests</b> — then matched photos for <b>50 articles</b> while logging every AI call and its cost (<b>16 calls</b>).</p>
+          <div class="k">AI image classification<br><span class="big">14/14 · 100%</span></div>
+          <p>Built an AI image classification pipeline that classified and selected the right photo for <b>14/14 test articles (100%)</b>, verified by <b>5 automated tests</b> — then classified and matched photos for <b>50 articles</b> while logging every AI call and its cost (<b>16 calls</b>).</p>
         </div>
       </div>
     </div>
@@ -647,7 +661,7 @@
   <section class="resume-sec reveal" aria-label="Projects">
     <div class="proj-grid">
       <article class="proj" id="proj-minireidb">
-        <div class="proj-loghead"><span>Log — PRJ-01 · MiniReIDB</span><span>✓ Shipped</span></div>
+        <div class="proj-loghead"><span>Log — MiniReIDB</span><span>✓ Shipped</span></div>
         <div class="proj-head"><h3>MiniReIDB</h3><span class="stack">C++ · Database Internals</span></div>
         <p>A database engine built <b>from scratch in C++</b> — storage, indexing and joins implemented by hand, then benchmarked against MySQL-class expectations.</p>
         <div class="chart" style="margin-top:14px"><h4>Measured benchmarks</h4>
@@ -660,7 +674,7 @@
       </article>
 
       <article class="proj" id="proj-argus">
-        <div class="proj-loghead"><span>Log — PRJ-02 · ARGUS</span><span>✓ Shipped</span></div>
+        <div class="proj-loghead"><span>Log — ARGUS</span><span>✓ Shipped</span></div>
         <div class="proj-head"><h3>ARGUS</h3><span class="stack">Python · LangChain · Chroma · LLMs</span></div>
         <p>A <b>Research Brief Agent</b> in Python that turns a clarified user request into a structured research mission.</p>
         <ul>
@@ -671,7 +685,7 @@
       </article>
 
       <article class="proj" id="proj-recoshop">
-        <div class="proj-loghead"><span>Log — PRJ-03 · RecoShop</span><span>✓ Shipped</span></div>
+        <div class="proj-loghead"><span>Log — RecoShop</span><span>✓ Shipped</span></div>
         <div class="proj-head"><h3>RecoShop</h3><span class="stack">Python · MongoDB · Node.js · Express.js · REST APIs</span></div>
         <p>An e-commerce app with REST APIs that <b>recommends products based on each shopper's browsing</b>.</p>
         <ul>
@@ -681,24 +695,24 @@
         <div class="foot"><a href="https://github.com/CodeBhavyaG" target="_blank" rel="noopener">GitHub ↗</a><span class="tag">MongoDB</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span></div>
       </article>
     </div>
-    <p style="font-size:13.5px;color:var(--muted);margin:12px 0 0">Also in the log above: the RAG project and the newer experiments (EXP-02 to EXP-04) — Kaggle Gemma 4, encrypted traffic classification, and the looped coder.</p>
+    <p style="font-size:13.5px;color:var(--muted);margin:12px 0 0">Also in the log above: the RAG project and the newer experiments — Kaggle Gemma 4, encrypted traffic classification, and the looped coder.</p>
   </section>
 
   <!-- SKILLS -->
   <div class="section-head reveal" id="skills"><h2>Skills</h2><p>Complete set · All technologies</p></div>
   <div class="skill-table reveal">
-    <div class="skill-row"><div class="sk">Languages</div><div class="sv">Python · C/C++ · JavaScript</div></div>
+    <div class="skill-row"><div class="sk">Languages</div><div class="sv">Python · C/C++ · JavaScript · Java</div></div>
     <div class="skill-row"><div class="sk">AI / ML</div><div class="sv">PyTorch · LangChain · Chroma (Vector DB) · NumPy · Pandas · RAG</div></div>
     <div class="skill-row"><div class="sk">Backend &amp; APIs</div><div class="sv">Node.js · Express.js · REST APIs · GraphQL · Microservices</div></div>
-    <div class="skill-row"><div class="sk">Databases</div><div class="sv">MongoDB · MySQL · Chroma</div></div>
-    <div class="skill-row"><div class="sk">Tools &amp; Other</div><div class="sv">Linux · Git · Unit Testing</div></div>
+    <div class="skill-row"><div class="sk">Databases</div><div class="sv">MongoDB · MySQL · PostgreSQL · Chroma</div></div>
+    <div class="skill-row"><div class="sk">Tools &amp; Other</div><div class="sv">Linux · Git · Unit Testing · Docker · Kubernetes</div></div>
   </div>
 
   <!-- CERTIFICATES & TRAINING — each one gets its own log -->
   <div class="section-head reveal" id="certificates"><h2>Certificates &amp; Training</h2><p>Three achievements · Three separate logs</p></div>
   <div class="cert-logs reveal">
     <article class="cert-log" id="cert-nptel">
-      <div class="proj-loghead"><span>Log — CERT-01 · Certificate</span><span>✓ Completed</span></div>
+      <div class="proj-loghead"><span>Log — NPTEL Certificate</span><span>✓ Completed</span></div>
       <div class="cert-log-body">
         <div><div class="score">86%</div><div class="score-lab">Final score in the NPTEL course</div></div>
         <div>
@@ -710,7 +724,7 @@
       </div>
     </article>
     <article class="cert-log" id="cert-redhat">
-      <div class="proj-loghead"><span>Log — CERT-02 · Certification</span><span>✓ Certified</span></div>
+      <div class="proj-loghead"><span>Log — Red Hat Certification</span><span>✓ Certified</span></div>
       <div class="cert-log-body">
         <div><div class="score">RH104</div><div class="score-lab">Red Hat course code</div></div>
         <div>
@@ -754,11 +768,11 @@
       <div class="edu-course">
         <span>Operating Systems</span>
         <span>Compiler Design</span>
-        <a href="#exp03">Computer Networks → EXP-03</a>
+        <a href="#exp03">Computer Networks → Traffic Classification</a>
         <span>Software Engineering</span>
       </div>
       <div class="edu-sub">Study, applied</div>
-      <p style="color:var(--muted);margin:0">The coursework doesn't sit apart from the builds: computer networks runs alongside the encrypted-traffic classification in EXP-03, and the systems subjects sit behind MiniReIDB — a database engine built from scratch in C++, benchmarked by hand.</p>
+      <p style="color:var(--muted);margin:0">The coursework doesn't sit apart from the builds: computer networks runs alongside the encrypted-traffic classification, and the systems subjects sit behind MiniReIDB — a database engine built from scratch in C++, benchmarked by hand.</p>
       <div class="edu-sub">Alongside the degree</div>
       <div class="edu-course">
         <a href="#cert-nptel">NPTEL — 86%</a>
@@ -795,32 +809,29 @@
         </div>
         <div class="hobby">
           <b>Model architecture experiments</b>
-          <span>Looped transformers and small models that fit real hardware (EXP-04)</span>
+          <span>Looped transformers and small models that fit real hardware</span>
         </div>
       </div>
     </article>
   </div>
 
-  <!-- BENCH -->
-  <div class="section-head reveal"><h2>On the bench — queued</h2><p>Next in development. Hypotheses waiting for time.</p></div>
-  <div class="bench reveal">
-    <article><div class="q">Queued · Networks</div><h3>NetPulse</h3><p>Real-time network health &amp; outage forensics. Build one deeply, not three shallowly.</p></article>
-    <article><div class="q">Queued · Networks</div><h3>FlowGuard</h3><p>Privacy-first traffic analyser &amp; intrusion detector — the natural follow-on from EXP-03.</p></article>
-    <article><div class="q">Queued · Networks</div><h3>NetSim Live</h3><p>Collaborative network design &amp; packet-flow simulator you can run in the browser.</p></article>
-  </div>
-
-
-  <!-- PUBLISH -->
-  <div class="section-head reveal" id="publish"><h2>Publish this portfolio</h2><p>How to put this page live for everyone</p></div>
-  <section class="exp-card reveal" aria-label="How to publish this portfolio">
-    <div class="exp-list">
-      <div class="exp-item"><div class="k">Fastest — GitHub Pages<br><span class="big">Free</span></div><p>Create a repo named <b>CodeBhavyaG.github.io</b> on GitHub, upload this <b>index.html</b> (and the <b>assets</b> folder, if any) to it, then go to <b>Settings → Pages</b> and set Source to <b>Deploy from a branch → main</b>. In about a minute your portfolio is live at <b>https://codebhavyaG.github.io</b> — share that link on your resume, LinkedIn and Codeforces profile.</p></div>
-      <div class="exp-item"><div class="k">Easiest drag &amp; drop<br><span class="big">Netlify / Vercel</span></div><p>Go to <b>netlify.com/drop</b> (or import the same GitHub repo in <b>vercel.com</b>), drag the folder containing <b>index.html</b> in, and you get a live URL instantly like <b>your-name.netlify.app</b>. Every push to GitHub redeploys automatically on Vercel/Netlify if you connect the repo.</p></div>
-      <div class="exp-item"><div class="k">Custom domain<br><span class="big">Optional</span></div><p>Once it is live, you can buy a domain (e.g. bhavyagupta.dev) and point it at GitHub Pages / Vercel / Netlify in their <b>Domains</b> settings — not required to ship, add it later. To update the site, just edit <b>index.html</b> and push again.</p></div>
+  <!-- CONTACT -->
+  <div class="section-head reveal" id="contact"><h2>Contact</h2><p>Email · LinkedIn · GitHub · LeetCode · Codeforces</p></div>
+  <section class="reveal" aria-label="Contact">
+    <div class="contact-grid">
+      <div class="contact-card"><div class="ck">Email</div><div class="cv"><a href="mailto:bhavyag1337@gmail.com">bhavyag1337@gmail.com</a></div><p>The fastest way to reach me — for internships, projects or collaboration.</p></div>
+      <div class="contact-card"><div class="ck">LinkedIn</div><div class="cv"><a href="https://linkedin.com/in/bhavya-gupta1337" target="_blank" rel="noopener">bhavya-gupta1337 &#8599;</a></div><p>Connect with me professionally — experience, certificates and updates.</p></div>
+      <div class="contact-card"><div class="ck">GitHub</div><div class="cv"><a href="https://github.com/CodeBhavyaG" target="_blank" rel="noopener">CodeBhavyaG &#8599;</a></div><p>The code behind the projects and experiments in this log.</p></div>
+      <div class="contact-card"><div class="ck">LeetCode</div><div class="cv"><a href="https://leetcode.com/u/Bhavyagcode" target="_blank" rel="noopener">Bhavyagcode &#8599;</a></div><p>Problem-solving practice and DSA progress.</p></div>
+      <div class="contact-card"><div class="ck">Codeforces</div><div class="cv"><a href="https://codeforces.com/profile/bhavyag1337" target="_blank" rel="noopener">bhavyag1337 &#8599;</a></div><p>Competitive programming profile and contest history.</p></div>
+    </div>
+    <div class="actions" style="margin-top:18px">
+      <a class="btn" href="mailto:bhavyag1337@gmail.com">Email me &#8599;</a>
+      <a class="btn secondary" href="https://linkedin.com/in/bhavya-gupta1337" target="_blank" rel="noopener">Message on LinkedIn &#8599;</a>
     </div>
   </section>
 
-  <footer class="site-footer" id="contact">
+  <footer class="site-footer">
     <div class="footer-main">
       <div class="footer-brand">
         <div class="f-name">Bhavya Gupta</div>
@@ -844,22 +855,21 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#certificates">Certificates &amp; Training</a></li>
           <li><a href="#about">About &amp; Education</a></li>
-          <li><a href="#publish">Publish this portfolio</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Experiments">
         <h4>Experiments</h4>
         <ul>
-          <li><a href="#exp04">EXP-04 — Looped Coder</a></li>
-          <li><a href="#exp03">EXP-03 — Traffic Classification</a></li>
-          <li><a href="#exp02">EXP-02 — Kaggle Gemma 4 Agent</a></li>
-          <li><a href="#exp01">EXP-01 — ARGUS</a></li>
-          <li><a href="#exp01b">EXP-01B — RecoShop</a></li>
-          <li><a href="#exp01c">EXP-01C — RAG-Project</a></li>
-          <li><a href="#proj-minireidb">PRJ-01 — MiniReIDB Log</a></li>
-          <li><a href="#proj-argus">PRJ-02 — ARGUS Log</a></li>
-          <li><a href="#proj-recoshop">PRJ-03 — RecoShop Log</a></li>
+          <li><a href="#exp04">Looped Coder</a></li>
+          <li><a href="#exp03">Traffic Classification</a></li>
+          <li><a href="#exp02">Kaggle Gemma 4 Agent</a></li>
+          <li><a href="#exp01">ARGUS</a></li>
+          <li><a href="#exp01b">RecoShop</a></li>
+          <li><a href="#exp01c">RAG-Project</a></li>
+          <li><a href="#proj-minireidb">MiniReIDB</a></li>
+          <li><a href="#proj-argus">ARGUS</a></li>
+          <li><a href="#proj-recoshop">RecoShop</a></li>
         </ul>
       </nav>
 
@@ -867,7 +877,6 @@
         <h4>Contact</h4>
         <address>
           <a href="mailto:bhavyag1337@gmail.com">bhavyag1337@gmail.com</a><br>
-          <a href="tel:+918287015740">+91-8287015740</a><br>
           <a href="https://codeforces.com/profile/bhavyag1337" target="_blank" rel="noopener">Codeforces — bhavyag1337 ↗</a><br>
           New Delhi, India<br>
           B.Tech CS — VIPS
@@ -887,7 +896,7 @@
         <a href="#contact">Contact</a>
         <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
       </nav>
-      <span class="mono">Next entry: EXP-05 — in development</span>
+      <span class="mono">Next entry — in development</span>
     </div>
   </footer>
 </div>
@@ -970,7 +979,7 @@
   // Safety fallback: reveal everything after 1.4s even if observer/scroll never fires (audit captures, no-scroll views)
   setTimeout(function(){
     revealEls.forEach(function(el){ el.classList.add('visible','inview'); });
-    document.querySelectorAll('.chart, .entry, .progress-mini').forEach(function(el){ el.classList.add('inview','visible'); });
+    document.querySelectorAll('.chart, .entry, .progress-strip').forEach(function(el){ el.classList.add('inview','visible'); });
   }, 1400);
   // hero stats are above the fold — run once on load too
   setTimeout(function(){ document.querySelectorAll('.stats').forEach(animateCounters); }, 400);
